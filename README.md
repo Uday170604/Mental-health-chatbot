@@ -6,8 +6,8 @@ An AI-powered mental health support chatbot that uses the **Gemini API** to hold
 
 This project explores how conversational AI can make basic mental health screening and support more approachable. It combines a generative chatbot (powered by Google's Gemini API) with two clinically recognized self-assessment tools:
 
-- **GAD-7** (Generalized Anxiety Disorder 7-item scale) — screens for anxiety severity
-- **PHQ-9** (Patient Health Questionnaire 9-item scale) — screens for depression severity
+- **GAD-7** (Generalized Anxiety Disorder 7-item scale) - screens for anxiety severity
+- **PHQ-9** (Patient Health Questionnaire 9-item scale) - screens for depression severity
 
 The chatbot interacts with the user conversationally, gathers responses to the screening questions, scores them, and offers supportive, context-aware responses based on the results.
 
